@@ -4,9 +4,18 @@ export const data = {
   email: "dharaneesh.j2024aids@sece.ac.in",
   phone: "+91 8825635188",
   github: "https://github.com/Dharaneesh2612",
+  linkedin: "https://www.linkedin.com/in/dharaneesh-j",
+  resume: "https://drive.google.com/file/d/17xeS0LvElACJyxwNYwTGSAMLL6LCrQtr/view?usp=sharing",
   bio: "Passionate B.Tech AI & DS student at Sri Eshwar College of Engineering, building intelligent full-stack applications with modern technologies. Skilled in MERN stack, AI integration, and competitive programming.",
 
   internship: [
+    {
+      role: "Mobile App Development Intern",
+      company: "WebNock Technology",
+      duration: "2026",
+      desc: "Developed responsive mobile application features and backend integrations. Worked on backend integration, testing, deployment, and improved user experience through efficient application design.",
+      tech: ["Flutter", "Android Studio", "Firebase Studio", "Dart", "Android App Development"],
+    },
     {
       role: "MERN Stack Development Intern",
       company: "Algotutor Pvt. Ltd.",
@@ -17,12 +26,17 @@ export const data = {
   ],
 
   education: [
-    { degree: "B.Tech - AI & DS", institution: "Sri Eshwar College of Engineering", score: "CGPA 7.12 (upto 4th sem)", year: "2024–2028" },
+    { degree: "B.Tech - AI & DS", institution: "Sri Eshwar College of Engineering", score: "CGPA 7.32 (upto 4th sem)", year: "2024–2028" },
     { degree: "HSC", institution: "Kids Park Matric Hr Sec School", score: "78.2%", year: "2022–2024" },
     { degree: "SSLC", institution: "Kids Park Matric Hr Sec School", score: "76.8%", year: "2021–2022" },
   ],
 
   projects: [
+    {
+      title: "CareerCraft – Student Achievement & Career Development Platform",
+      desc: "Cross-platform Flutter application for managing student certificates, projects, internships, skills, tasks, and digital portfolios. Integrated Firebase Authentication and Cloud Firestore for secure authentication and real-time data management with Provider for state management. Features automated PDF resume generation, QR-based portfolio sharing, image/file uploads, notifications, and responsive modern UI using reusable custom widgets.",
+      tech: ["Flutter", "Dart", "Firebase", "Cloud Firestore", "Provider"],
+    },
     {
       title: "AI-Powered Travel Planner & Trip Management System",
       desc: "MERN Stack AI Travel Planner generating personalized itineraries based on destination, budget, trip duration, and preferences. Features hotel recommendations, budget estimation, and multilingual support.",
@@ -58,7 +72,7 @@ export const data = {
   ],
 
   codingProfiles: [
-    { name: "SkillRack", handle: "747 score", url: "https://www.skillrack.com/faces/resume.xhtml?id=dharaneesh" },
+    { name: "SkillRack", handle: "800 score", url: "https://www.skillrack.com/faces/resume.xhtml?id=dharaneesh" },
     { name: "LeetCode", handle: "Dharaneesh01", url: "https://leetcode.com/u/Dharaneesh01/" },
     { name: "CodeChef", handle: "dharaneesh_08", url: "https://www.codechef.com/users/dharaneesh_08" },
     { name: "HackerRank", handle: "dharaneeshdhara4", url: "https://www.hackerrank.com/profile/dharaneeshdhara4" },
